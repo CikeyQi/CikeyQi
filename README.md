@@ -65,6 +65,19 @@
 
 
 <!--START_SECTION:waka-->
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Asia/Shanghai
+
+💬 Programming Languages: 
+Other                    2 hrs 16 mins       ████████████████████████░   94.94 % 
+JavaScript               7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.06 % 
+
+🔥 Editors: 
+Edge                     2 hrs 23 mins       █████████████████████████   100.00 % 
+```
+
 **I Mostly Code in JavaScript** 
 
 ```text
@@ -78,7 +91,7 @@ Vue                      2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 07/12/2026 01:05:01 UTC
+ Last Updated on 07/12/2026 06:52:44 UTC
 <!--END_SECTION:waka-->
 
 <div align="right">
