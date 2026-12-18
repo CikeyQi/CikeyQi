@@ -71,10 +71,11 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    5 hrs 37 mins       █████████████████████████   100.00 % 
+Other                    6 hrs 18 mins       █████████████████████████   99.01 % 
+JavaScript               3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.99 % 
 
 🔥 Editors: 
-Edge                     5 hrs 37 mins       █████████████████████████   100.00 % 
+Edge                     6 hrs 22 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
@@ -90,7 +91,7 @@ Vue                      2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 17/12/2026 05:02:07 UTC
+ Last Updated on 18/12/2026 04:26:44 UTC
 <!--END_SECTION:waka-->
 
 <div align="right">
